@@ -1,8 +1,8 @@
 {
-  "code": 4,
-  "version": "1.2.0",
+  "code": 5,
+  "version": "1.2.1",
   "nouveautes": "Photo d'un reçu ou d'une recette, et un onglet Réglages avec la sauvegarde et l'historique.",
-  "fichier": "Garde-manger-1.2.0.apk",
-  "taille": 15600790,
-  "sha256": "31811c546054c7051d3218dba5cf8aa06e2811d952f992ef0f5fc91278453486"
+  "fichier": "Garde-manger-1.2.1.apk",
+  "taille": 15600934,
+  "sha256": "4ecb84e61c04fa5314e9d6198fb680f69f8aed657f204b5f3d80da163f31b45e"
 }
