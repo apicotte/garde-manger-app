@@ -1,8 +1,8 @@
 {
-  "code": 3,
-  "version": "1.1.0",
-  "nouveautes": "Les prochaines mises à jour s'installent directement depuis l'app.",
-  "fichier": "Garde-manger-1.1.0.apk",
-  "taille": 5911761,
-  "sha256": "2b89be65c4c6ef83a4e620274c3a9fcfd270462e30063d430bc1374aba9b4595"
+  "code": 4,
+  "version": "1.2.0",
+  "nouveautes": "Photo d'un reçu ou d'une recette, et un onglet Réglages avec la sauvegarde et l'historique.",
+  "fichier": "Garde-manger-1.2.0.apk",
+  "taille": 15600790,
+  "sha256": "31811c546054c7051d3218dba5cf8aa06e2811d952f992ef0f5fc91278453486"
 }
