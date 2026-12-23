@@ -1,8 +1,8 @@
 {
-  "code": 7,
-  "version": "1.4.0",
-  "nouveautes": "Prends un produit en photo : son nom s'écrit tout seul. Il reste à choisir l'endroit et la quantité.",
-  "fichier": "Garde-manger-1.4.0.apk",
-  "taille": 15618994,
-  "sha256": "8db3ead230e10360c8c2a3cd3f46fcf2341a5288da1ecd26f2179380c58dadba"
+  "code": 8,
+  "version": "1.4.1",
+  "nouveautes": "Correction : après une photo, tu reviens bien au produit, au reçu ou à la recette.",
+  "fichier": "Garde-manger-1.4.1.apk",
+  "taille": 15620366,
+  "sha256": "7f19472e63f18b3affb149d53558b1167b7dd0acdc7ab6449de378257c9cc832"
 }
