@@ -1,8 +1,8 @@
 {
-  "code": 13,
-  "version": "1.6.3",
-  "nouveautes": "Le partage démarre même si le téléphone bloque, et Réglages dit toujours où il en est.",
-  "fichier": "Garde-manger-1.6.3.apk",
-  "taille": 15618263,
-  "sha256": "a767c0baa5b112eb0cee2e5633ccbff6624fdfaffb79014e4909aa5760179051"
+  "code": 14,
+  "version": "1.6.4",
+  "nouveautes": "Le partage est réparé : les deux téléphones montrent la même liste.",
+  "fichier": "Garde-manger-1.6.4.apk",
+  "taille": 15619179,
+  "sha256": "b294931484e8023c8e4d460c4177696b640dd600f50e2e6b9e9db8810388f363"
 }
