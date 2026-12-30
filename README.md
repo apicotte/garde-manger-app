@@ -2,4 +2,4 @@
 
 Application Android privée : l'inventaire partagé d'un foyer. Seuls les comptes autorisés peuvent s'y connecter.
 
-[Télécharger la version 1.5.0](Garde-manger-1.5.0.apk)
+[Télécharger la version 1.6.0](Garde-manger-1.6.0.apk)

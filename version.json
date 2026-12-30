@@ -1,8 +1,8 @@
 {
-  "code": 9,
-  "version": "1.5.0",
-  "nouveautes": "Chaque couple a maintenant son propre inventaire.",
-  "fichier": "Garde-manger-1.5.0.apk",
-  "taille": 15620922,
-  "sha256": "bfe289323e4c9763e953e4f4d4a2243c4c5dd9a46bb0f708f5c49ed6fa20609e"
+  "code": 10,
+  "version": "1.6.0",
+  "nouveautes": "Remplis la liste d'épicerie avec une photo ou une capture d'écran, et photographie une recette dans « J'ai cuisiné ».",
+  "fichier": "Garde-manger-1.6.0.apk",
+  "taille": 15634671,
+  "sha256": "3e674fb7d0c0472b6d3beea0516b568dc08d0e892c028930418e451613c3a499"
 }
