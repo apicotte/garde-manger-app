@@ -1,8 +1,8 @@
 {
-  "code": 11,
-  "version": "1.6.1",
-  "nouveautes": "Après un ajout, l'app revient à la liste d'épicerie. Tes changements sont gardés même si le partage tombe en panne.",
-  "fichier": "Garde-manger-1.6.1.apk",
-  "taille": 15634911,
-  "sha256": "cffd7fabbb742aceb18a78ae537f017e0110689bdd6fe1646fad0b0d3b34fd6b"
+  "code": 12,
+  "version": "1.6.2",
+  "nouveautes": "Le partage est réparé : les deux téléphones montrent la même liste, et ce qui n’avait jamais été envoyé est récupéré.",
+  "fichier": "Garde-manger-1.6.2.apk",
+  "taille": 15617291,
+  "sha256": "98ba8bc770c1903d4907c067752bd4de3db25cf392d87bea23ddda74dd26d42c"
 }
