@@ -1,8 +1,8 @@
 {
-  "code": 12,
-  "version": "1.6.2",
-  "nouveautes": "Le partage est réparé : les deux téléphones montrent la même liste, et ce qui n’avait jamais été envoyé est récupéré.",
-  "fichier": "Garde-manger-1.6.2.apk",
-  "taille": 15617291,
-  "sha256": "98ba8bc770c1903d4907c067752bd4de3db25cf392d87bea23ddda74dd26d42c"
+  "code": 13,
+  "version": "1.6.3",
+  "nouveautes": "Le partage démarre même si le téléphone bloque, et Réglages dit toujours où il en est.",
+  "fichier": "Garde-manger-1.6.3.apk",
+  "taille": 15618263,
+  "sha256": "a767c0baa5b112eb0cee2e5633ccbff6624fdfaffb79014e4909aa5760179051"
 }
