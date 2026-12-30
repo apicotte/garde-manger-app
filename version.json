@@ -1,8 +1,8 @@
 {
-  "code": 8,
-  "version": "1.4.1",
-  "nouveautes": "Correction : après une photo, tu reviens bien au produit, au reçu ou à la recette.",
-  "fichier": "Garde-manger-1.4.1.apk",
-  "taille": 15620366,
-  "sha256": "7f19472e63f18b3affb149d53558b1167b7dd0acdc7ab6449de378257c9cc832"
+  "code": 9,
+  "version": "1.5.0",
+  "nouveautes": "Chaque couple a maintenant son propre inventaire.",
+  "fichier": "Garde-manger-1.5.0.apk",
+  "taille": 15620922,
+  "sha256": "bfe289323e4c9763e953e4f4d4a2243c4c5dd9a46bb0f708f5c49ed6fa20609e"
 }
