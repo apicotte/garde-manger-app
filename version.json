@@ -1,8 +1,8 @@
 {
-  "code": 10,
-  "version": "1.6.0",
-  "nouveautes": "Remplis la liste d'épicerie avec une photo ou une capture d'écran, et photographie une recette dans « J'ai cuisiné ».",
-  "fichier": "Garde-manger-1.6.0.apk",
-  "taille": 15634671,
-  "sha256": "3e674fb7d0c0472b6d3beea0516b568dc08d0e892c028930418e451613c3a499"
+  "code": 11,
+  "version": "1.6.1",
+  "nouveautes": "Après un ajout, l'app revient à la liste d'épicerie. Tes changements sont gardés même si le partage tombe en panne.",
+  "fichier": "Garde-manger-1.6.1.apk",
+  "taille": 15634911,
+  "sha256": "cffd7fabbb742aceb18a78ae537f017e0110689bdd6fe1646fad0b0d3b34fd6b"
 }
